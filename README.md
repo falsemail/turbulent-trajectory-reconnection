@@ -4,7 +4,15 @@ This repository accompanies the research manuscript *Recovering particle identit
 
 ## Download the complete frozen package
 
-Download and unpack the [v1.0.0 archive](https://github.com/falsemail/turbulent-trajectory-reconnection/releases/download/v1.0.0/turbulent-trajectory-reconnection-v1.0.0.zip). The tagged release also provides a [SHA-256 checksum](https://github.com/falsemail/turbulent-trajectory-reconnection/releases/download/v1.0.0/SHA256SUMS.txt). The archive includes the full directory layout, derived coordinates, frozen model weights, saved assignments, and numerical results. The source files in the repository root give direct access to the implementation.
+Download the source archive from the version linked in this repository's releases and extract it. The numbered `.zip.part*` files together contain the complete runnable package. From the extracted directory, join and check them, then unpack the result.
+
+```sh
+cat turbulent-trajectory-reconnection-v1.0.0.zip.part* > turbulent-trajectory-reconnection-v1.0.0.zip
+shasum -a 256 -c SHA256SUMS.txt
+unzip turbulent-trajectory-reconnection-v1.0.0.zip
+```
+
+The inner archive includes the frozen weights, tracer arrays, paired assignments and numerical results. The repository also provides core source files for reading online.
 
 ## Reproduce the reported comparisons
 
